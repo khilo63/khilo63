@@ -4,14 +4,14 @@
 
 [![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-portfolio--khilo.vercel.app-58a6ff?style=for-the-badge)](https://portfolio-khilo.vercel.app/)
 
-🌐 Network Technology & Cloud Infrastructure student @ **Carleton University** / **Algonquin College**
-📡 Integration Engineer Intern @ **Ericsson** — working on 5G Core Service-Based Architecture
-🏛️ Former Network Services Intern @ **House of Commons, Parliament of Canada**
-🐍 Building automation that turns manual network/ITSM ops into scriptable, testable systems
+Network Technology & Cloud Infrastructure student @ **Carleton University** / **Algonquin College**
+Integration Engineer Intern @ **Ericsson** — working on 5G Core Service-Based Architecture
+Former Network Services Intern @ **House of Commons, Parliament of Canada**
+Building automation that turns manual network/ITSM ops into scriptable, testable systems
 
 ---
 
-## 🔗 Highlighted Projects
+## Highlighted Projects
 
 ### [netops-toolkit](https://github.com/khilo63/netops-toolkit) — ITSM ↔ Network Correlation & K8s Health Automation
 
@@ -34,7 +34,7 @@ pod-health dashboard, and an animated OSPF convergence visualizer.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages & Scripting:** Python · Bash/Shell · C · C++ · Cisco IOS CLI
 **Cloud & DevOps:** Kubernetes · Docker · CI/CD (GitHub Actions) · Azure · Git/GitHub
